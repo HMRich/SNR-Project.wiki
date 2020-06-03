@@ -1,6 +1,6 @@
 In Battle:
 * Using potions on other party Anatures
-* Priorty and two part moves
+* Priority and two part moves
 * More move animations
 
 Outside of Battle:
@@ -15,3 +15,4 @@ Outside of Battle:
 * Customizable Home
 * Add Music & Sound Effects
 * Earning Moves as you level up
+* Rival
