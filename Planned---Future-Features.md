@@ -14,3 +14,4 @@ Outside of Battle:
 * Make your own Anature at the end of the game
 * Customizable Home
 * Add Music & Sound Effects
+* Earning Moves as you level up
