@@ -13,3 +13,4 @@ Outside of Battle:
 * Player Customization
 * Make your own Anature at the end of the game
 * Customizable Home
+* Add Music & Sound Effects
